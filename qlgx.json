@@ -4,28 +4,21 @@
     "list": [
       {
         "name": "摸鱼本地包",
-        "url": "https://ghm.078465.xyz/https://raw.githubusercontent.com/IY-CPU/IY/refs/heads/main/%E6%9C%AC%E5%9C%B0%E3%80%90%E6%91%B8%E9%B1%BC%E5%84%BF%E3%80%91.zip",
+        "url": "https://raw.githubusercontent.com/IY-CPU/IY/refs/heads/main/%E6%9C%AC%E5%9C%B0%E3%80%90%E6%91%B8%E9%B1%BC%E5%84%BF%E3%80%91.zip",
         "icon": "https://cdn04132025.gitlink.org.cn/api/v1/repos/zn777/qile/raw/jkpz.png",
         "version": "26/05/17"
       },
       {
         "name": "小虎斑本地包",
-        "url": "https://ghm.078465.xyz/https://raw.githubusercontent.com/IY-CPU/IY/refs/heads/main/%E5%B0%8F%E8%99%8E%E6%96%91.zip",
+        "url": "https://raw.githubusercontent.com/IY-CPU/IY/refs/heads/main/%E5%B0%8F%E8%99%8E%E6%96%91.zip",
         "icon": "https://cdn04132025.gitlink.org.cn/api/v1/repos/zn777/qile/raw/jkpz.png",
         "version": "26/05/17"
       },
       {
         "name": "天神本地包",
-        "url": "https://ghm.078465.xyz/https://raw.githubusercontent.com/IY-CPU/IY/refs/heads/main/%E7%BC%98%E8%B5%B7%E3%80%90%E5%A4%A9%E7%A5%9EIY%E3%80%91.zip",
+        "url": "https://raw.githubusercontent.com/IY-CPU/IY/refs/heads/main/%E7%BC%98%E8%B5%B7%E3%80%90%E5%A4%A9%E7%A5%9EIY%E3%80%91.zip",
         "icon": "https://cdn04132025.gitlink.org.cn/api/v1/repos/zn777/qile/raw/jkpz.png",
         "version": "26/05/17"
-      },
-      {
-        "name": "日后本地包",
-        "url": "http://jiduo666.de5.net:60266/jiduo/vox本地包.zip",
-        "icon": "http://jiduo666.de5.net:60266/jiduo/23.jpg",
-        "copy": "",
-        "version": "最新vox本地包"
       },
       {
         "name": "TVbox助手",
@@ -152,6 +145,18 @@
         "url": "https://gh-proxy.com/https://github.com/2dust/v2rayNG/releases/download/2.2.3/v2rayNG_2.2.3_arm64-v8a.apk",
         "icon": "https://cdn04132025.gitlink.org.cn/api/v1/repos/zn777/qile/raw/v2.png",
         "version": "手机2.2.3"
+      },
+      {
+        "name": "APKtool M",
+        "url": "https://www.xn--rgv465a.top/apps/Apktool_M_v2.4.0-250315(2025031501).apk",
+        "icon": "https://www.xn--rgv465a.top/icon/apktoolm.png",
+        "version": "Ver.2.4.0-250315"
+      },
+      {
+        "name": "1DM+",
+        "url": "https://www.xn--rgv465a.top/apps/1DM+_16.0.1.apk",
+        "icon": "https://www.xn--rgv465a.top/icon/1dm.png",
+        "version": "Ver.16.0.1"
       },
       {
         "name": "网页电视",
@@ -424,7 +429,7 @@
   },
 
   {
-    "name": " OK影视/影视仓有配置",
+    "name": " 七乐版含配置",
     "list": [
       {
         "name": "OK影视手机",
@@ -482,9 +487,9 @@
       },
       {
         "name": "鱼壳七乐版",
-        "url": "https://pan.uvqzu.cn/f/AQ33Uv/WebHomeTV%E4%B8%83%E4%B9%90183%E7%89%8826072608.apk",
+        "url": "https://dl.kstore.dev/download/2710/WebHomeTVql188.apk",
         "icon": "https://cdn04132025.gitlink.org.cn/api/v1/repos/zn777/qile/raw/ok.png",
-        "version": "手机183版"
+        "version": "手机188版"
       }
       
     ]
